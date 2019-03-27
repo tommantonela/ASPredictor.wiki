@@ -11,11 +11,11 @@ Welcome to the ASPredictor wiki! ASPredictor is a tool for predicting dependency
 
 # Pipeline Description
 
-The components also allow several configuration options. The main functionality consists of three steps, namely: pre-processing, classification construction, and smell prediction.
+The main functionality consists of three steps, namely: pre-processing, classification construction, and smell prediction.
 
+![Tool Pipeline Overview](https://github.com/tommantonela/ASPredictor/blob/gh-pages/tool_pipeline.png)
 
-
-[Click]() to see the image in full size.
+[Click](https://github.com/tommantonela/ASPredictor/blob/gh-pages/tool_pipeline.png) to see the image in full size.
 
 - The _Extract-Detect_ component parses Java source code from predefined versions and extracts information about packages and their usage relations (with other packages) in the form of dependency graphs. This extraction relies on a Java static analyzer. The package dependency graphs are stored in Rigi format.
 
@@ -27,7 +27,7 @@ At last, the results of the predictions, both at the level of individual depende
 
 # Documentation
 
-The tool has several configuration options:
+The components also allow several configuration options.
 
 ```
  -classifier <arg>     The base classifier to be used for predictions.
