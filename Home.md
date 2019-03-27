@@ -73,3 +73,9 @@ The components also allow several configuration options.
 
 _ASPredictor_ is licenced under the Apache License V2.0. Copyright 2016 - ISISTAN - UNICEN - CONICET
 
+# Additional Information
+
+For more information check: 
+* _Can network analysis techniques help to predict design dependencies? An Initial Study_ J. Andrés Díaz-Pace, Antonela Tommasel, Daniela Godoy. 2018 IEEE International Conference on Software Architecture Companion (ICSA-C) [10.1109/ICSA-C.2018.00025](https://arxiv.org/pdf/1808.02776.pdf)
+
+* _Towards Anticipation of Architectural Smells using Link Prediction Techniques_ J. Andrés Díaz-Pace, Antonela Tommasel, Daniela Godoy. 2018 IEEE 18th International Working Conference on Source Code Analysis and Manipulation (SCAM) [10.1109/SCAM.2018.00015](https://arxiv.org/pdf/1808.06362.pdf)
