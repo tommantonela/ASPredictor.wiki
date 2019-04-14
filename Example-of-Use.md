@@ -6,7 +6,9 @@ In the `example` folder you can find three system versions for testing the predi
 * `VERSION_NAME_similarities.rsf` file containing the computed similarities (either topological, content-based or both types of similarities). This file is the result of using the `parse` option.
 * `VERSION_NAME_depends.rsf` file contaning the dependencies in the system. This file is the result of using the `parse` option.
 
-* `VERSION_NAME_PREVISION-VERSION_NAME-ACTUAL_predicted_dependencies_CLASSIFIER.odem` file containing the predicted dependencies and their confidence score. his file is the result of using the `dependencies` option.
+* `VERSION_NAME_PREVIOUS-VERSION_NAME-CURRENT_predicted_dependencies_CLASSIFIER.odem` file containing the predicted dependencies and their confidence score. `VERSION_NAME_PREVIOUS` and `VERSION_NAME_CURRENT` are the versions on which the prediction is based on, and `CLASSIFIER` is the name of the classifier used in the prediction.This file is the result of using the `dependencies` option.
+
+
 
 ## Format of `contains.rsf`
 
