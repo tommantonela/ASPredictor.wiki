@@ -1,4 +1,5 @@
-In the `example` folder you can find three system versions for testing the predictor. For each system version, the folder contains:
+In the `example` folder you can find three system versions for testing the predictor: `apache-camel-2.0.0`, `apache-camel-2.1.0` and `apache-camel-2.2.0`. For both `apache-camel-2.0.0` and `apache-camel-2.1.0`, the folder contains:
+
 * Source code for extracting the dependency graph and computing the dependencies.
 * `.odem` file from which the dependency graph can also be extracted.
 
