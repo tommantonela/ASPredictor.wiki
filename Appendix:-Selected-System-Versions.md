@@ -20,4 +20,4 @@ For each version, we also report the number of predictable smells. Note that the
 ![Hibernate](https://github.com/tommantonela/ASPredictor/blob/gh-pages/table_hibernate.png)
 
 ### Weka
-![Weka](https://github.com/tommantonela/ASPredictor/blob/gh-pages/table_weka.png)
+![Weka](https://github.com/tommantonela/ASPredictor/blob/gh-pages/table_weka_.png)
